@@ -30,5 +30,3 @@ Passionate about Coding & Learning New Technologies.
   <img src="https://github-profile-trophy.vercel.app/?username=nur3455&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/ https://github.com/nur3455)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/https://www.facebook.com/nh.jolok)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/https://www.instagram.com/jolok_man/)  
-
