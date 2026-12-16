@@ -24,9 +24,14 @@ Passionate about Coding & Learning New Technologies.
   <img src="https://streak-stats.demolab.com?user=nur3455&theme=tokyonight&hide_border=true" />
 </p>
 
-🏆 GitHub Trophies
+🚀 Featured Project
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nur3455&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
+🤖 Nur's AI Assistant
+
+An AI-powered chatbot designed to provide smart and interactive conversations.
+
+🌐 Live Demo: Try My AI Assistant
+
+💻 Source Code: GitHub Repository
+
 
