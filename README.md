@@ -16,6 +16,9 @@
   <a href="https://www.instagram.com/jolok_man" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
   </a>
+  <a href="https://wa.me/819034653455" target="_blank">
+    <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp" height="30" width="40" />
+  </a>
 </p>
 
 Passionate about Coding & Learning New Technologies.
